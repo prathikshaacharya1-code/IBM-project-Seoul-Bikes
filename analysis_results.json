@@ -1,0 +1,251 @@
+{
+  "insights": {
+    "total_rows": 8760,
+    "clean_rows": 8465,
+    "duplicate_rows": 0,
+    "peak_hour": 18,
+    "peak_season": "Summer",
+    "best_month": "Jun",
+    "avg_daily_rentals": 17485.0,
+    "busiest_day": "13 Jun 2018",
+    "busiest_day_count": 36149,
+    "missing_values": {
+      "Date": 0,
+      "bikes": 0,
+      "Hour": 0,
+      "temp": 0,
+      "humidity": 0,
+      "wind": 0,
+      "visibility": 0,
+      "dew_point": 0,
+      "solar": 0,
+      "rainfall": 0,
+      "snowfall": 0,
+      "Seasons": 0,
+      "Holiday": 0,
+      "functioning": 0,
+      "Month": 0,
+      "MonthName": 0
+    }
+  },
+  "stats": {
+    "bikes": {
+      "mean": 729.16,
+      "std": 642.35,
+      "min": 2.0,
+      "max": 3556.0,
+      "median": 542.0
+    },
+    "temp": {
+      "mean": 12.77,
+      "std": 12.1,
+      "min": -17.8,
+      "max": 39.4,
+      "median": 13.5
+    },
+    "humidity": {
+      "mean": 58.15,
+      "std": 20.48,
+      "min": 0.0,
+      "max": 98.0,
+      "median": 57.0
+    },
+    "wind": {
+      "mean": 1.73,
+      "std": 1.03,
+      "min": 0.0,
+      "max": 7.4,
+      "median": 1.5
+    },
+    "visibility": {
+      "mean": 1433.87,
+      "std": 609.05,
+      "min": 27.0,
+      "max": 2000.0,
+      "median": 1690.0
+    },
+    "solar": {
+      "mean": 0.57,
+      "std": 0.87,
+      "min": 0.0,
+      "max": 3.52,
+      "median": 0.01
+    },
+    "rainfall": {
+      "mean": 0.15,
+      "std": 1.13,
+      "min": 0.0,
+      "max": 35.0,
+      "median": 0.0
+    },
+    "snowfall": {
+      "mean": 0.08,
+      "std": 0.44,
+      "min": 0.0,
+      "max": 8.8,
+      "median": 0.0
+    }
+  },
+  "chart_hourly": {
+    "hours": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "values": [
+      561.5,
+      441.9,
+      312.8,
+      210.8,
+      137.5,
+      144.2,
+      298.2,
+      626.6,
+      1050.2,
+      667.9,
+      545.8,
+      621.3,
+      723.2,
+      758.2,
+      784.6,
+      857.4,
+      962.3,
+      1177.2,
+      1554.0,
+      1235.8,
+      1105.3,
+      1066.5,
+      954.2,
+      693.9
+    ]
+  },
+  "chart_seasonal": {
+    "seasons": [
+      "Summer",
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "values": [
+      1034.1,
+      924.1,
+      746.3,
+      225.5
+    ]
+  },
+  "chart_monthly": {
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "values": [
+      201.6,
+      225.9,
+      511.6,
+      753.2,
+      982.1,
+      1245.7,
+      987.2,
+      876.2,
+      1079.5,
+      978.5,
+      718.7,
+      249.1
+    ]
+  },
+  "chart_holiday": {
+    "labels": [
+      "Holiday",
+      "No Holiday"
+    ],
+    "values": [
+      529.2,
+      739.3
+    ]
+  },
+  "chart_temp": {
+    "bins": [
+      "<-10",
+      "-10\u20130",
+      "0\u201310",
+      "10\u201320",
+      "20\u201330",
+      "30\u201340"
+    ],
+    "values": [
+      141.4,
+      210.3,
+      429.9,
+      841.7,
+      1150.4,
+      1106.4
+    ]
+  },
+  "chart_corr": {
+    "features": [
+      "humidity",
+      "snowfall",
+      "rainfall",
+      "wind",
+      "visibility",
+      "solar",
+      "temp"
+    ],
+    "values": [
+      -0.202,
+      -0.152,
+      -0.129,
+      0.125,
+      0.212,
+      0.274,
+      0.563
+    ]
+  },
+  "chart_top_hours": {
+    "hours": [
+      "17",
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "values": [
+      415556,
+      548568,
+      436229,
+      390172,
+      376479
+    ]
+  }
+}
